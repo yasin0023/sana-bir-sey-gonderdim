@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-02T04:13:28.064576+00:00",
+  "updated_at": "2026-12-03T08:52:05.323684+00:00",
   "mode": "paper_only",
   "source": "Yahoo Finance via yfinance; BIST .IS; 15-minute bars, delayed/availability not guaranteed",
   "symbols": [
     {
       "symbol": "THYAO",
-      "price": 320.0,
-      "bar_time": "2026-12-01T17:30:00+03:00",
+      "price": 321.0,
+      "bar_time": "2026-12-03T11:15:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "ASELS",
-      "price": 337.75,
-      "bar_time": "2026-12-01T17:30:00+03:00",
+      "price": 339.0,
+      "bar_time": "2026-12-03T11:15:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "TUPRS",
-      "price": 348.25,
-      "bar_time": "2026-12-01T17:30:00+03:00",
+      "price": 349.5,
+      "bar_time": "2026-12-03T11:15:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "BIMAS",
-      "price": 371.0,
-      "bar_time": "2026-12-01T17:30:00+03:00",
+      "price": 372.25,
+      "bar_time": "2026-12-03T11:15:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "AKBNK",
-      "price": 59.6,
-      "bar_time": "2026-12-01T17:30:00+03:00",
+      "price": 61.05,
+      "bar_time": "2026-12-03T11:15:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "GARAN",
-      "price": 140.9,
-      "bar_time": "2026-12-01T17:30:00+03:00",
+      "price": 143.4,
+      "bar_time": "2026-12-03T11:15:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "FROTO",
-      "price": 70.4,
-      "bar_time": "2026-12-01T17:30:00+03:00",
+      "price": 68.15,
+      "bar_time": "2026-12-03T11:15:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "SISE",
-      "price": 32.44,
-      "bar_time": "2026-12-01T17:30:00+03:00",
+      "price": 32.14,
+      "bar_time": "2026-12-03T11:15:00+03:00",
       "signal": "HOLD"
     }
   ],
   "errors": [],
   "cash": 72775.53,
-  "market_value": 28263.6,
-  "equity": 101039.13,
-  "return_pct": 1.0391,
+  "market_value": 28486.1,
+  "equity": 101261.63,
+  "return_pct": 1.2616,
   "open_positions": {
     "BIMAS": {
       "qty": 26,
