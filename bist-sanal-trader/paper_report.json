@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-04T15:50:18.965786+00:00",
+  "updated_at": "2026-12-07T20:39:52.192903+00:00",
   "mode": "paper_only",
   "source": "Yahoo Finance via yfinance; BIST .IS; 15-minute bars, delayed/availability not guaranteed",
   "symbols": [
     {
       "symbol": "THYAO",
-      "price": 317.75,
-      "bar_time": "2026-12-04T17:30:00+03:00",
+      "price": 310.5,
+      "bar_time": "2026-12-07T17:30:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "ASELS",
-      "price": 336.0,
-      "bar_time": "2026-12-04T17:30:00+03:00",
+      "price": 334.0,
+      "bar_time": "2026-12-07T17:30:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "TUPRS",
-      "price": 335.5,
-      "bar_time": "2026-12-04T17:30:00+03:00",
-      "signal": "HOLD"
+      "price": 333.5,
+      "bar_time": "2026-12-07T17:30:00+03:00",
+      "signal": "BUY"
     },
     {
       "symbol": "BIMAS",
-      "price": 371.75,
-      "bar_time": "2026-12-04T17:30:00+03:00",
+      "price": 364.5,
+      "bar_time": "2026-12-07T17:30:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "AKBNK",
-      "price": 57.95,
-      "bar_time": "2026-12-04T17:30:00+03:00",
+      "price": 56.55,
+      "bar_time": "2026-12-07T17:30:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "GARAN",
-      "price": 139.7,
-      "bar_time": "2026-12-04T17:30:00+03:00",
+      "price": 137.5,
+      "bar_time": "2026-12-07T17:30:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "FROTO",
-      "price": 66.8,
-      "bar_time": "2026-12-04T17:30:00+03:00",
+      "price": 65.2,
+      "bar_time": "2026-12-07T17:30:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "SISE",
-      "price": 31.32,
-      "bar_time": "2026-12-04T17:30:00+03:00",
+      "price": 30.54,
+      "bar_time": "2026-12-07T17:30:00+03:00",
       "signal": "HOLD"
     }
   ],
   "errors": [],
-  "cash": 72775.53,
-  "market_value": 28138.8,
-  "equity": 100914.33,
-  "return_pct": 0.9143,
+  "cash": 63094.36,
+  "market_value": 37263.5,
+  "equity": 100357.86,
+  "return_pct": 0.3579,
   "open_positions": {
     "BIMAS": {
       "qty": 26,
@@ -75,6 +75,12 @@
       "avg": 327.0,
       "entry_fee": 9.81,
       "entry_time": "2026-11-20T17:30:00+03:00"
+    },
+    "TUPRS": {
+      "qty": 29,
+      "avg": 333.5,
+      "entry_fee": 9.6715,
+      "entry_time": "2026-12-07T17:30:00+03:00"
     }
   },
   "recent_trades": [
@@ -169,6 +175,16 @@
       "qty": 30,
       "price": 327.0,
       "fee": 9.81,
+      "reason": "SMA5/SMA20 bullish crossover"
+    },
+    {
+      "time": "2026-12-07T20:39:52.192903+00:00",
+      "bar_time": "2026-12-07T17:30:00+03:00",
+      "symbol": "TUPRS",
+      "side": "BUY",
+      "qty": 29,
+      "price": 333.5,
+      "fee": 9.67,
       "reason": "SMA5/SMA20 bullish crossover"
     }
   ],
