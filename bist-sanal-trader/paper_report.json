@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-23T20:15:59.603096+00:00",
+  "updated_at": "2026-12-24T14:44:28.485890+00:00",
   "mode": "paper_only",
   "source": "Yahoo Finance via yfinance; BIST .IS; 15-minute bars, delayed/availability not guaranteed",
   "symbols": [
     {
       "symbol": "THYAO",
       "price": 339.5,
-      "bar_time": "2026-12-23T17:30:00+03:00",
+      "bar_time": "2026-12-24T17:00:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "ASELS",
-      "price": 358.25,
-      "bar_time": "2026-12-23T17:30:00+03:00",
+      "price": 365.0,
+      "bar_time": "2026-12-24T17:00:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "TUPRS",
-      "price": 347.25,
-      "bar_time": "2026-12-23T17:30:00+03:00",
+      "price": 347.75,
+      "bar_time": "2026-12-24T17:00:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "BIMAS",
-      "price": 391.0,
-      "bar_time": "2026-12-23T17:30:00+03:00",
+      "price": 393.75,
+      "bar_time": "2026-12-24T17:00:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "AKBNK",
-      "price": 57.95,
-      "bar_time": "2026-12-23T17:30:00+03:00",
+      "price": 58.9,
+      "bar_time": "2026-12-24T17:00:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "GARAN",
-      "price": 140.0,
-      "bar_time": "2026-12-23T17:30:00+03:00",
+      "price": 140.6,
+      "bar_time": "2026-12-24T17:00:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "FROTO",
-      "price": 60.8,
-      "bar_time": "2026-12-23T17:30:00+03:00",
+      "price": 60.75,
+      "bar_time": "2026-12-24T17:00:00+03:00",
       "signal": "HOLD"
     },
     {
       "symbol": "SISE",
-      "price": 30.86,
-      "bar_time": "2026-12-23T17:30:00+03:00",
+      "price": 30.9,
+      "bar_time": "2026-12-24T17:00:00+03:00",
       "signal": "HOLD"
     }
   ],
   "errors": [],
   "cash": 72156.41,
-  "market_value": 29861.65,
-  "equity": 102018.06,
-  "return_pct": 2.0181,
+  "market_value": 29868.25,
+  "equity": 102024.66,
+  "return_pct": 2.0247,
   "open_positions": {
     "THYAO": {
       "qty": 30,
